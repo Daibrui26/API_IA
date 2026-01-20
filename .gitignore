@@ -1,0 +1,46 @@
+# Build Folders
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Auto-generated files
+*.dotCover
+*.ncrunch*
+*.resharper
+_ReSharper*/
+*.vs
+
+# Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# ASP.NET temporary files
+App_Data/
+*.log
+*.vspscc
+
+# Environment files
+.env
+.env.*.local
+
+# Others
+*.db
+*.sqlite
+*.DS_Store
+Thumbs.db
+
+# ASP.NET Core publish folder
+publish/
