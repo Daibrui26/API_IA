@@ -44,3 +44,4 @@ Thumbs.db
 
 # ASP.NET Core publish folder
 publish/
+.fake
